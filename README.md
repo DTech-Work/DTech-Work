@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:475569&height=170&section=header&text=Dhatri%20Mehta&fontSize=42&fontColor=e2e8f0&fontAlignY=38&desc=Software%20Developer%20%C2%B7%20Web%20%26%20Mobile&descSize=16&descAlignY=58&animation=fadeIn" alt="Dhatri Mehta · Software Developer, Web & Mobile" width="100%" />
+<img src="assets/wave-header.svg" alt="Dhatri Mehta · Software Developer, Web & Mobile" width="100%" />
 
 **I build mobile and web products that ship to real users.**
 
-<a href="https://linkedin.com/in/dhatri-m-906932275"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://linkedin.com/in/dhatri-m-906932275"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMTEyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
 <a href="mailto:dmehta.tech@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 <img src="https://img.shields.io/badge/Ahmedabad%2C%20India-0f172a?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
 
@@ -141,8 +141,8 @@ I'm also pursuing my MCA at **LJ University** after finishing my BCA with First 
 
 <div align="center">
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=DTech-Work&show_icons=true&hide_border=true&bg_color=0f172a&title_color=e2e8f0&text_color=94a3b8&icon_color=94a3b8&count_private=true" alt="Stats" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DTech-Work&layout=compact&hide_border=true&bg_color=0f172a&title_color=e2e8f0&text_color=94a3b8" alt="Top languages" />
+<img width="48%" src="https://raw.githubusercontent.com/DTech-Work/DTech-Work/main/profile-summary-card-output/nord_dark/3-stats.svg" alt="GitHub stats" />
+<img width="48%" src="https://raw.githubusercontent.com/DTech-Work/DTech-Work/main/profile-summary-card-output/nord_dark/2-most-commit-language.svg" alt="Top languages" />
 
 </div>
 
@@ -150,6 +150,6 @@ I'm also pursuing my MCA at **LJ University** after finishing my BCA with First 
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:475569,100:0f172a&height=80&section=footer" alt="" />
+<img src="assets/wave-footer.svg" alt="" width="100%" />
 
 </div>
