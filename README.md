@@ -1,181 +1,147 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:3EC6E0&height=200&section=header&text=Dhatri%20Mehta&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%C2%B7%20Web%20%26%20Mobile&descAlignY=58&descSize=18" alt="header" />
+<img src="assets/header.svg" alt="Dhatri Mehta · Software Developer, Web & Mobile" width="100%" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=6C63FF&center=true&vCenter=true&width=600&lines=I+build+mobile+and+web+products;that+ship+to+real+users.;React+Native+%7C+MERN+%7C+TypeScript;2+apps+live+on+Play+Store+%26+App+Store" alt="Typing SVG" />
-</a>
+**I build mobile and web products that ship to real users.**
+
+<a href="https://linkedin.com/in/dhatri-m-906932275"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:dmehta.tech@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<img src="https://img.shields.io/badge/Ahmedabad%2C%20India-0f172a?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
+
+</div>
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-dhatri--m-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dhatri-m-906932275)
-[![Email](https://img.shields.io/badge/Email-dmehta.tech@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dmehta.tech@gmail.com)
-![Location](https://img.shields.io/badge/Ahmedabad-India-6C63FF?style=for-the-badge&logo=googlemaps&logoColor=white)
-
-</div>
-
----
-
 ## 👋 About Me
 
-I'm a software developer working across **React Native** and the **MERN stack**, currently on the **R&D team at [Genovari](https://genovari.com)** in Ahmedabad. I've shipped **two production apps** to both the **Google Play Store** and the **Apple App Store**, and I enjoy taking an idea all the way from code to a live release.
+I'm a software developer working across **React Native** and the **MERN stack**, currently in the R&D team at **Genovari**. I've shipped two production apps to both the Play Store and the App Store, and I'm pursuing my MCA at LJ University.
 
-I'm also pursuing my **MCA at LJ University** (2025–2027) after completing my BCA with First Class.
+<br/>
 
-- 🔭 Currently: building and improving B2B SaaS products at Genovari
-- 📱 Focus: cross-platform mobile apps with React Native + Expo
-- 🌐 Also working with: React, Next.js, Node.js, TypeScript
-- 🎓 Learning: going deeper through my MCA while shipping real products
+## 🚀 Shipped
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## 🚀 Featured Work
+### Nestora
+**Real estate CRM** for agents, brokers and property sales teams. Lead tracking from first contact to closed deal, property catalog, shared site-visit calendar and deal pipeline in one app.
 
-Two apps I've built that are **live on both stores**.
+`React Native` `Expo` `TypeScript`
 
-### 🏠 Nestora — Real Estate CRM
-> A mobile CRM for agents, brokers and property sales teams.
+[App Store](https://apps.apple.com/us/app/nestora/id6809775400) · [Play Store](https://play.google.com/store/apps/details?id=com.genovari.nestora)
 
-- Real-time dashboard for tasks, active buyer leads and upcoming site visits
-- Lead tracking from first contact to closed deal, with one-tap call / WhatsApp / email
-- Property catalog with photos and pricing
-- Shared site-visit calendar and deal pipeline view
-- Client directory, plus Face ID / fingerprint lock
+<img src="assets/nestora-ios.png" width="140" alt="Nestora on iPhone" />&nbsp;<img src="assets/nestora-android.png" width="140" alt="Nestora on Android" />
 
-**Stack:** `React Native` `Expo` `TypeScript`
+</td>
+<td width="50%" valign="top">
 
-[![App Store](https://img.shields.io/badge/App_Store-Download-000000?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/us/app/nestora/id6809775400)
-[![Play Store](https://img.shields.io/badge/Google_Play-Download-34A853?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.genovari.nestora)
+### Trackova
+**Attendance and workforce management**, including expense tracking with a status-colored calendar and fuel-sheet flows.
 
-### ⏱️ Trackova — Attendance & Workforce Management
-> A mobile app for attendance and workforce management, including expense tracking.
+`React Native` `Expo`
 
-- Attendance tracking and workforce management flows
-- Expense tracking with a status-colored calendar
-- Fuel-sheet flows
+[App Store](https://apps.apple.com/us/app/trackova/id6804581743) · [Play Store](https://play.google.com/store/apps/details?id=com.genovari.trackova)
 
-**Stack:** `React Native` `Expo`
+<img src="assets/trackova-ios.png" width="140" alt="Trackova on iPhone" />&nbsp;<img src="assets/trackova-android.png" width="140" alt="Trackova on Android" />
 
-[![App Store](https://img.shields.io/badge/App_Store-Download-000000?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/us/app/trackova/id6804581743)
-[![Play Store](https://img.shields.io/badge/Google_Play-Download-34A853?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.genovari.trackova)
+</td>
+</tr>
+</table>
 
-### 📸 App Screenshots
+<details>
+<summary><b>More projects</b></summary>
 
-<!-- Upload your screenshots to an `assets/` folder in this repo, then update the file names below. -->
-
-<div align="center">
-
-| Nestora (Android) | Nestora (iPhone) | Trackova (Android) | Trackova (iPhone) |
-|:---:|:---:|:---:|:---:|
-| <img src="assets/nestora-android.png" width="180"/> | <img src="assets/nestora-ios.png" width="180"/> | <img src="assets/trackova-android.png" width="180"/> | <img src="assets/trackova-ios.png" width="180"/> |
-
-</div>
-
----
-
-## 💼 Experience
-
-| Role | Company | Period | Details |
-|---|---|---|---|
-| **Software Developer – R&D** | Genovari · Ahmedabad (Hybrid) | Jul 2026 – Present | Building Nestora, Trackova and other products across mobile and web |
-| **MERN Stack Intern** | Srkwebapp Innovations LLP · Jaipur (Remote) | Mar 2026 – Apr 2026 | Next.js, Node.js, Express.js, MySQL, Git, GitHub |
-| **Mobile Application Developer Intern** | AllTakeGlobal · Ahmedabad (On-site) | May 2025 – Jan 2026 | React Native, React.js, Android, Kotlin, Firebase, REST APIs, Axios |
-
----
-
-## 🧩 More Projects
+<br/>
 
 | Project | What it is | Tech |
 |---|---|---|
-| **QuickDials** | Local business directory across India with category search, business listings, a blog and a wedding planning module. Delivered as a client project, live on Vercel | `Next.js` `React` `Vercel` |
-| **LeadGenX360** | Mobile app for AI-based lead collection and email automation, with a lead dashboard, campaign tracking and analytics | `React Native` `Expo` `JWT` `REST APIs` |
-| **Affiliate Marketing App** | Android app for product link sharing and earnings tracking, with email verification, password reset, click tracking and profile image upload | `React Native` `Expo` `React Navigation` `Context API` `AsyncStorage` `JWT` |
-| **LifeCare and Cure Website** | Responsive company website with reusable UI components. Source code is under a client confidentiality agreement | `React (Vite)` `JavaScript` `Tailwind CSS` |
-| **StudyMusic** | Focus music streaming app for students, with email and Google sign-in, categorized playlists and an admin panel for song management | `Kotlin` `Firebase` `ExoPlayer` `Material Design` |
-| **VibeStream** 👥 | Music platform with registration, song playback/downloads and custom playlists. Built as a **3-person team project**, where I handled backend database operations with Django ORM | `Django` `Python` `SQLite` `HTML` `CSS` `JavaScript` |
+| **QuickDials** | Local business directory across India with category search, listings, a blog and a wedding planning module. Client project, live on Vercel | `Next.js` `React` `Vercel` |
+| **LeadGenX360** | Mobile app for AI-based lead collection and email automation, with a lead dashboard, campaign tracking and analytics | `React Native` `Expo` `JWT` |
+| **Affiliate Marketing App** | Android app for product link sharing and earnings tracking, with email verification, click tracking and profile management | `React Native` `Expo` `Context API` `JWT` |
+| **LifeCare and Cure** | Responsive company website with reusable UI components (client work, source under confidentiality agreement) | `React (Vite)` `Tailwind CSS` |
+| **StudyMusic** | Focus music streaming app for students, with email and Google sign-in, playlists and an admin panel | `Kotlin` `Firebase` `ExoPlayer` |
+| **VibeStream** | Music platform with playback, downloads and custom playlists. Built in a 3-person team, handling backend database operations | `Django` `Python` `SQLite` |
 
----
+</details>
 
-## 🛠️ Tech Stack
+<br/>
 
-<div align="center">
+## 💼 Experience
 
-**Mobile**
+<table>
+<tr>
+<th align="center">Position</th>
+<th align="center">Company</th>
+<th align="center">Field</th>
+<th align="center">Work Period</th>
+</tr>
+<tr>
+<td><b>Software Developer, R&D</b></td>
+<td><b>Genovari</b></td>
+<td><b>B2B SaaS · Mobile & Web</b></td>
+<td><b>2026-07 — now</b></td>
+</tr>
+<tr>
+<td>MERN Stack Intern</td>
+<td>Srkwebapp Innovations LLP</td>
+<td>Full-Stack Web Development</td>
+<td>2026-03 — 2026-04</td>
+</tr>
+<tr>
+<td>Mobile App Developer Intern</td>
+<td>AllTakeGlobal</td>
+<td>Mobile Apps · React Native</td>
+<td>2025-05 — 2026-01</td>
+</tr>
+</table>
 
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+<br/>
 
-**Web & Backend**
+## 🎓 Education
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+- MCA, Computer Applications @ LJ University (2025 - 2027)
+- BCA, Computer Applications @ LJ University (2022 - 2025) · First Class
+- Diploma in Graphic Designing and Web Development @ Cohesion IIT (2021 - 2022)
 
-**Languages & Databases**
+<details>
+<summary><b>Certifications</b></summary>
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+<br/>
 
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-</div>
-
----
-
-## 🎓 Education & Certifications
-
-**Education**
-- 🎓 **MCA**, LJ University: Sep 2025 – Jun 2027
-- 🎓 **BCA**, LJ University: Jun 2022 – Jun 2025 · *First Class*
-
-**Certifications**
 - Mastering Laravel Framework and PHP: Board Infinity (2024)
+- Programming for Everybody, Getting Started with Python: University of Michigan / Coursera (2024)
 - SQL: A Practical Introduction for Querying Databases: IBM (2023)
-- Programming for Everybody (Python): University of Michigan / Coursera (2024)
-- Google UX Design Certificate: Google (2024)
 - Interactivity with JavaScript: Coursera (2023)
 - Data Visualization and Communication with Tableau: Coursera (2023)
 
----
+</details>
 
-## 📊 GitHub Stats
+<br/>
 
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-I'm always happy to talk about mobile apps, web development and building products.
+## 🛠️ Stack
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dhatri-m-906932275)
-[![Email](https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dmehta.tech@gmail.com)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3EC6E0,100:6C63FF&height=100&section=footer" alt="footer" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,express,kotlin,firebase,mysql,python,django,tailwind,git,github&perline=14" alt="Tech stack" />
 
 </div>
-"# DTech-Work" 
+
+<br/>
+
+## 📊 GitHub
+
+<div align="center">
+
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=DTech-Work&show_icons=true&hide_border=true&bg_color=0f172a&title_color=e2e8f0&text_color=94a3b8&icon_color=94a3b8&count_private=true" alt="Stats" />
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DTech-Work&layout=compact&hide_border=true&bg_color=0f172a&title_color=e2e8f0&text_color=94a3b8" alt="Top languages" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:475569,100:0f172a&height=80&section=footer" alt="" />
+
+</div>
