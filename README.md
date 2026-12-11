@@ -14,9 +14,11 @@
 
 ## 👋 About Me
 
-I'm Dhatri, a software developer from Ahmedabad, India, working across **React Native** and the **MERN stack**. I'm currently part of the R&D team at **Genovari**, where I work on mobile and web products for the company's B2B SaaS suite, including **Nestora** (real estate CRM) and **Trackova** (attendance and workforce management). Both are live on the Google Play Store and the Apple App Store.
+I'm Dhatri, a software developer from Ahmedabad, India, working across **React Native** and the **MERN stack**. I'm currently part of the Software R&D team at **Genovari**, where I work on mobile and web products for the company's B2B SaaS suite, including **Nestora** (real estate CRM) and **Trackova** (attendance and workforce management). Both are live on the Google Play Store and the Apple App Store.
 
-Before Genovari, I worked as a **mobile application developer intern** at AllTakeGlobal (React Native, Android, Kotlin, Firebase) and as a **MERN stack intern** at Srkwebapp Innovations LLP (Next.js, Node.js, Express.js, MySQL). Along the way I've built client websites, a local business directory, lead-generation and affiliate apps, and music apps, both solo and in a team.
+I'm also building **Assetra**, a mobile app that helps organizations track and manage their IT and facility assets. It has a full asset registry, QR code scanning to pull up an asset's details and history, maintenance scheduling, and complaint tracking.
+
+Before Genovari, I worked as a **mobile application developer intern** at AllTakeGlobal (React Native, Android, Kotlin, Firebase). Along the way I've built client websites, a local business directory, lead-generation and affiliate apps, and music apps, both solo and in a team.
 
 I'm also pursuing my MCA at **LJ University** after finishing my BCA with First Class, and I like to keep learning by building things that real people use.
 
@@ -52,6 +54,8 @@ I'm also pursuing my MCA at **LJ University** after finishing my BCA with First 
 </td>
 </tr>
 </table>
+
+<p><sub>Currently building: <b>Assetra</b>, an asset management app with QR code lookup, maintenance and complaint tracking.</sub></p>
 
 <details>
 <summary><b>More projects</b></summary>
