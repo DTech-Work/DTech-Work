@@ -14,7 +14,11 @@
 
 ## 👋 About Me
 
-I'm a software developer working across **React Native** and the **MERN stack**, currently in the R&D team at **Genovari**. I've shipped two production apps to both the Play Store and the App Store, and I'm pursuing my MCA at LJ University.
+I'm Dhatri, a software developer from Ahmedabad, India, working across **React Native** and the **MERN stack**. I'm currently part of the R&D team at **Genovari**, where I work on mobile and web products for the company's B2B SaaS suite, including **Nestora** (real estate CRM) and **Trackova** (attendance and workforce management). Both are live on the Google Play Store and the Apple App Store.
+
+Before Genovari, I worked as a **mobile application developer intern** at AllTakeGlobal (React Native, Android, Kotlin, Firebase) and as a **MERN stack intern** at Srkwebapp Innovations LLP (Next.js, Node.js, Express.js, MySQL). Along the way I've built client websites, a local business directory, lead-generation and affiliate apps, and music apps, both solo and in a team.
+
+I'm also pursuing my MCA at **LJ University** after finishing my BCA with First Class, and I like to keep learning by building things that real people use.
 
 <br/>
 
