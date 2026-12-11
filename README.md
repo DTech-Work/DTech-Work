@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Dhatri Mehta · Software Developer, Web & Mobile" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:475569&height=170&section=header&text=Dhatri%20Mehta&fontSize=42&fontColor=e2e8f0&fontAlignY=38&desc=Software%20Developer%20%C2%B7%20Web%20%26%20Mobile&descSize=16&descAlignY=58&animation=fadeIn" alt="Dhatri Mehta · Software Developer, Web & Mobile" width="100%" />
 
 **I build mobile and web products that ship to real users.**
 
